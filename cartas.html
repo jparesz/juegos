@@ -2379,7 +2379,7 @@ const clone=o=>JSON.parse(JSON.stringify(o));
 const me=ls.get("id")||token(10); ls.set("id",me);
 const RANDO="RANDO", MAX=20;
 const GAME="cartas";
-const GAMES={cartas:["C","Cartas contra la humanidad","Cards against humanity"],oveja:["V","La oveja negra","The black sheep"],diccionario:["D","El diccionario mentiroso","The lying dictionary"],musica:["M","Rebobina","Rewind"]};
+const GAMES={cartas:["C","Cartas contra la humanidad","Cards against humanity"],oveja:["V","La oveja negra","The black sheep"],diccionario:["D","El diccionario mentiroso","The lying dictionary"],musica:["M","Rebobina","Rewind"],lengua:["B","Muérdete la lengua","Bite your tongue"],disimula:["S","Disimula","Act natural"]};
 /* ---------- idioma: el elegido a mano; si no, el del móvil ---------- */
 const ui=()=>ls.get("lang")||(/^(es|ca|gl|eu)/i.test(navigator.language||"es")?"es":"en");
 const X=(es,en)=>ui()==="en"?en:es;
