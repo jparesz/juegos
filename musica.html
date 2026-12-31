@@ -2385,7 +2385,7 @@ const RANDO="RANDO", MAX=20;
 /* Quien pone la canción sale un momento a Spotify: se le espera más */
 const LEJOS=60000;
 const GAME="musica";
-const GAMES={cartas:["C","Cartas contra la humanidad","Cards against humanity"],oveja:["V","La oveja negra","The black sheep"],diccionario:["D","El diccionario mentiroso","The lying dictionary"],musica:["M","Rebobina","Rewind"],lengua:["B","Muérdete la lengua","Bite your tongue"],disimula:["S","Disimula","Act natural"]};
+const GAMES={cartas:["C","Cartas contra la humanidad","Cards against humanity"],oveja:["V","La oveja negra","The black sheep"],diccionario:["D","El diccionario mentiroso","The lying dictionary"],musica:["M","Rebobina","Rewind"],lengua:["B","Muérdete la lengua","Bite your tongue"],disimula:["S","Disimula","Act natural"],stop:["T","¡Stop!","Stop!"],elemental:["E","Elemental","Elementary"]};
 /* ---------- idioma: el elegido a mano; si no, el del móvil ---------- */
 const ui=()=>ls.get("lang")||(/^(es|ca|gl|eu)/i.test(navigator.language||"es")?"es":"en");
 const X=(es,en)=>ui()==="en"?en:es;

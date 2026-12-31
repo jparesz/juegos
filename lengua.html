@@ -39,7 +39,7 @@ dialog{border:0;padding:22px var(--l) calc(20px + var(--b));background:#fff;colo
 .note{background:#fff}.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.chips button{min-height:46px;padding:8px 16px}.chips .on{background:var(--k);color:#fff}input::placeholder{text-transform:none}
 .paso output{display:grid;place-items:center;font-weight:800;font-size:20px;border:2px solid var(--k);border-radius:26px;background:#fff}
 .score{list-style:none;display:grid;gap:8px;margin-top:8px;padding:0}.score li{display:grid;grid-template-columns:minmax(0,8em) minmax(0,1fr) 2em;gap:10px;align-items:center;font-weight:700}.score i{height:14px;border-radius:7px;background:#00000026;overflow:hidden}.score i b{display:block;height:100%;background:var(--k)}.score strong{text-align:right;font-size:19px}
-.bar p{text-align:center}.dos{gap:8px}.bar .main+.dos{margin-top:8px}.eqs+.hint{margin-top:8px}textarea,dialog input{width:100%}
+.bar p{text-align:center}.dos{gap:8px}.bar .main+.dos{margin-top:8px}.eqs+.hint,.chips+.hint{margin-top:8px}textarea,dialog input{width:100%}
 :root{--bg:#ff9bd2;--k:#4a0a3c}.card{box-shadow:0 3px 0 #a8437a66}
 .eqs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px}.eq{background:#fff;border-radius:20px;padding:12px;display:grid;gap:8px;align-content:start}.eq h3{margin:0;font-size:18px;font-weight:800}.eq button{min-height:44px;padding:6px 10px;overflow-wrap:anywhere}.eq span{font-weight:600;padding:4px 2px;overflow-wrap:anywhere}.e0 h3{color:#c22c4b}.e1 h3{color:#5a35b5}
 .tab{padding:20px 22px;text-align:center}.tab .pal{font-weight:800;font-size:clamp(32px,10vw,46px);line-height:1.04;letter-spacing:-.03em;overflow-wrap:anywhere}.tab small{display:block;font-size:16px;font-weight:500;letter-spacing:0}.tab ul{list-style:none;padding:14px 0 0;margin:14px 0 0;border-top:3px solid #ff4f6d;display:grid;gap:7px;font-weight:700;font-size:21px;line-height:1.15}.tab li small{font-size:14px}
@@ -2383,7 +2383,7 @@ const clone=o=>JSON.parse(JSON.stringify(o));
 const me=ls.get("id")||token(10); ls.set("id",me);
 const RANDO="RANDO", MAX=20;
 const GAME="lengua";
-const GAMES={cartas:["C","Cartas contra la humanidad","Cards against humanity"],oveja:["V","La oveja negra","The black sheep"],diccionario:["D","El diccionario mentiroso","The lying dictionary"],musica:["M","Rebobina","Rewind"],lengua:["B","Muérdete la lengua","Bite your tongue"],disimula:["S","Disimula","Act natural"]};
+const GAMES={cartas:["C","Cartas contra la humanidad","Cards against humanity"],oveja:["V","La oveja negra","The black sheep"],diccionario:["D","El diccionario mentiroso","The lying dictionary"],musica:["M","Rebobina","Rewind"],lengua:["B","Muérdete la lengua","Bite your tongue"],disimula:["S","Disimula","Act natural"],stop:["T","¡Stop!","Stop!"],elemental:["E","Elemental","Elementary"]};
 /* ---------- idioma: el elegido a mano; si no, el del móvil ---------- */
 const ui=()=>ls.get("lang")||(/^(es|ca|gl|eu)/i.test(navigator.language||"es")?"es":"en");
 const X=(es,en)=>ui()==="en"?en:es;

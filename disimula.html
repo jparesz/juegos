@@ -39,7 +39,7 @@ dialog{border:0;padding:22px var(--l) calc(20px + var(--b));background:#fff;colo
 .note{background:#fff}.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.chips button{min-height:46px;padding:8px 16px}.chips .on{background:var(--k);color:#fff}input::placeholder{text-transform:none}
 .paso output{display:grid;place-items:center;font-weight:800;font-size:20px;border:2px solid var(--k);border-radius:26px;background:#fff}
 .score{list-style:none;display:grid;gap:8px;margin-top:8px;padding:0}.score li{display:grid;grid-template-columns:minmax(0,8em) minmax(0,1fr) 2em;gap:10px;align-items:center;font-weight:700}.score i{height:14px;border-radius:7px;background:#00000026;overflow:hidden}.score i b{display:block;height:100%;background:var(--k)}.score strong{text-align:right;font-size:19px}
-.bar p{text-align:center}.dos{gap:8px}.bar .main+.dos{margin-top:8px}.eqs+.hint{margin-top:8px}textarea,dialog input{width:100%}
+.bar p{text-align:center}.dos{gap:8px}.bar .main+.dos{margin-top:8px}.eqs+.hint,.chips+.hint{margin-top:8px}textarea,dialog input{width:100%}
 :root{--bg:#b9a4ff;--k:#1f1147}.card{box-shadow:0 3px 0 #6a54b066}
 .sec{display:block;width:100%;text-align:center;padding:24px 20px;border:0;color:var(--k);font:inherit}.sec b{display:block;font-size:clamp(30px,10vw,46px);line-height:1.06;letter-spacing:-.03em;overflow-wrap:anywhere;font-weight:800}.sec b small{font-size:18px;letter-spacing:0;font-weight:500}.sec small{display:block;font-size:15px;font-weight:600;margin-top:8px}.sec>small:first-child{margin:0 0 6px}.sec p{margin-top:10px}.tapada{background:var(--k)!important;color:#fff!important}.tapada b{font-size:24px;letter-spacing:-.01em}.otra{font-size:24px;font-weight:700}.otra small{display:inline;margin-left:8px}
 .ord{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:6px}.ord li{display:flex;gap:12px;align-items:center;font-weight:600;font-size:18px}.ord b{width:32px;height:32px;border-radius:50%;background:var(--k);color:#fff;display:grid;place-items:center;font-size:15px;flex:none}.ord .yo{font-weight:800}.ord .yo b{background:#ffd23f;color:var(--k)}
@@ -2382,7 +2382,7 @@ const clone=o=>JSON.parse(JSON.stringify(o));
 const me=ls.get("id")||token(10); ls.set("id",me);
 const RANDO="RANDO", MAX=20;
 const GAME="disimula";
-const GAMES={cartas:["C","Cartas contra la humanidad","Cards against humanity"],oveja:["V","La oveja negra","The black sheep"],diccionario:["D","El diccionario mentiroso","The lying dictionary"],musica:["M","Rebobina","Rewind"],lengua:["B","Muérdete la lengua","Bite your tongue"],disimula:["S","Disimula","Act natural"]};
+const GAMES={cartas:["C","Cartas contra la humanidad","Cards against humanity"],oveja:["V","La oveja negra","The black sheep"],diccionario:["D","El diccionario mentiroso","The lying dictionary"],musica:["M","Rebobina","Rewind"],lengua:["B","Muérdete la lengua","Bite your tongue"],disimula:["S","Disimula","Act natural"],stop:["T","¡Stop!","Stop!"],elemental:["E","Elemental","Elementary"]};
 /* ---------- idioma: el elegido a mano; si no, el del móvil ---------- */
 const ui=()=>ls.get("lang")||(/^(es|ca|gl|eu)/i.test(navigator.language||"es")?"es":"en");
 const X=(es,en)=>ui()==="en"?en:es;
