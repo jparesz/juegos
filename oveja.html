@@ -35,6 +35,7 @@ dialog{border:0;padding:22px var(--l) calc(20px + var(--b));background:#fff;colo
 @media(min-width:700px){dialog{margin:auto;border-radius:24px}}
 .fresh .q,.fresh .hero{animation:in .3s ease-out}@keyframes in{from{transform:translateY(-18px);opacity:0}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.paso{display:grid;grid-template-columns:56px minmax(0,110px) 56px;gap:8px;margin:6px 0 8px}.paso button{padding:0;font-size:26px;line-height:1}.paso input{text-align:center;font-weight:800;font-size:22px;padding:8px}.lab{font-weight:700;margin-top:12px}.hint{font-size:15px}.hint .text{padding:0;min-height:44px;font-size:15px;display:inline}
 </style></head><body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="ov" viewBox="0 0 64 50" overflow="visible"><path d="M20 36v11M27 38v10M41 38v10M48 36v11" stroke="var(--cara)" stroke-width="4" stroke-linecap="round"/><path d="M17 38a9 9 0 0 1-7-15 9 9 0 0 1 9-12 10 10 0 0 1 17-4 10 10 0 0 1 16 5 9 9 0 0 1 6 14 8.500 8.500 0 0 1-8 12 9 9 0 0 1-13 2 9 9 0 0 1-12 0 7 7 0 0 1-8-2z" fill="var(--lana)"/><path d="M12 32a9 9 0 0 0 5 6 7 7 0 0 0 8 2 9 9 0 0 0 12 0 9 9 0 0 0 13-2 8.500 8.500 0 0 0 9-6c-8 5-39 6-47 0z" fill="var(--sombra)"/><path d="M50 13l11-1c1 3-3 6-7 5z" fill="var(--cara)"/><path d="M39 13l-9-2c-1 3 2 6 6 5z" fill="var(--cara)"/><path d="M37 14c0-5 15-5 16 0 1 6-1 16-8 16s-9-10-8-16z" fill="var(--cara)"/><path d="M36 14a5 5 0 0 1 5-7 5 5 0 0 1 8 0 5 5 0 0 1 4 7c-5-3-12-3-17 0z" fill="var(--lana)"/><circle cx="41.500" cy="18" r="1.900" fill="var(--ojo)"/><circle cx="48.500" cy="18" r="1.900" fill="var(--ojo)"/></symbol></svg>
 <div id="app"></div><dialog id="sheet" aria-label="Opciones"></dialog><div id="toast" role="status"></div>
@@ -2358,6 +2359,7 @@ var qrcode = function() {
 </script>
 <script>const PREG=[["Di un animal de granja.", "Name a farm animal."], ["Di algo que siempre pierdes en casa.", "Name something you always lose at home."], ["¿Cuál es el peor día de la semana?", "What's the worst day of the week?"], ["Di un ingrediente de pizza.", "Name a pizza topping."], ["¿Qué te llevarías a una isla desierta?", "What would you take to a desert island?"], ["Di una excusa para llegar tarde.", "Name an excuse for being late."], ["¿Qué superpoder elegirías?", "Which superpower would you choose?"], ["Di algo que hay en todas las neveras.", "Name something found in every fridge."], ["¿Cuál es el mejor sabor de helado?", "What's the best ice cream flavour?"], ["Di algo que se hace en la ducha además de lavarse.", "Name something people do in the shower besides washing."], ["Di un país donde se come bien.", "Name a country with great food."], ["¿Qué animal da más miedo?", "Which animal is the scariest?"], ["Di un regalo de Navidad aburrido.", "Name a boring Christmas present."], ["¿Qué es lo primero que miras al despertarte?", "What's the first thing you look at when you wake up?"], ["Di algo que huele mal.", "Name something that smells bad."], ["Di una fruta amarilla.", "Name a yellow fruit."], ["¿A qué edad se empieza a ser viejo?", "At what age do you start being old?"], ["Di algo que harías si te tocara la lotería.", "Name something you'd do if you won the lottery."], ["Di una mentira que todo el mundo ha dicho.", "Name a lie everyone has told."], ["¿Cuál es la mejor película para ver con resaca?", "What's the best film to watch with a hangover?"], ["Di una bebida que siempre hay en una fiesta.", "Name a drink there always is at a party."], ["Di algo que no se debe hacer en una primera cita.", "Name something you shouldn't do on a first date."], ["¿Qué profesión tiene la gente más rara?", "Which job has the strangest people?"], ["Di un sonido que pone de los nervios.", "Name a sound that drives you mad."], ["Di algo que se hace a escondidas.", "Name something people do in secret."], ["¿Qué animal sería el peor compañero de piso?", "Which animal would be the worst flatmate?"], ["Di un número del uno al diez.", "Name a number from one to ten."], ["Di un color de coche.", "Name a car colour."], ["¿Qué comida está mejor al día siguiente?", "Which food is better the next day?"], ["Di algo que se rompe fácilmente.", "Name something that breaks easily."], ["Di un lugar donde da vergüenza que te suene el móvil.", "Name a place where it's embarrassing if your phone rings."], ["¿Cuál es el invento más importante?", "What's the most important invention?"], ["Di algo que hay en el bolso de una abuela.", "Name something in a grandmother's handbag."], ["Di una palabra que grita un entrenador de fútbol.", "Name a word a football coach shouts."], ["¿Qué parte del cuerpo es la más fea?", "Which body part is the ugliest?"], ["Di algo que comprarías en una gasolinera de noche.", "Name something you'd buy at a petrol station at night."], ["Di un famoso que se cree muy guapo.", "Name a celebrity who thinks they're very handsome."], ["¿Con qué se come mejor el pan?", "What's the best thing to eat with bread?"], ["Di algo que da más asco con pelos.", "Name something that's more disgusting with hairs in it."], ["Di un propósito de Año Nuevo.", "Name a New Year's resolution."], ["¿Cuál es la peor asignatura del colegio?", "What's the worst school subject?"], ["Di algo que nunca le prestarías a un amigo.", "Name something you'd never lend a friend."], ["Di una ciudad para una despedida de soltero.", "Name a city for a stag or hen party."], ["¿Qué hace la gente cuando se aburre en una reunión?", "What do people do when they're bored in a meeting?"], ["Di un villano de película.", "Name a film villain."], ["Di un deporte que aburre en la tele.", "Name a sport that's boring on TV."], ["¿Qué se pone uno para parecer inteligente?", "What do people wear to look clever?"], ["Di algo que hace todo el mundo en un ascensor.", "Name something everyone does in a lift."], ["Di una cosa redonda.", "Name something round."], ["¿Cuál es la mejor hora para irse de una fiesta?", "What's the best time to leave a party?"], ["Di algo que encuentras debajo del sofá.", "Name something you find under the sofa."], ["Di un nombre típico de perro.", "Name a typical dog's name."], ["¿Qué te haría dejar a tu pareja en el acto?", "What would make you break up on the spot?"], ["Di algo que se hace con los ojos cerrados.", "Name something you do with your eyes closed."], ["Di una canción que siempre suena en las bodas.", "Name a song that's always played at weddings."], ["¿Qué animal tiene la vida más fácil?", "Which animal has the easiest life?"], ["Di un tema prohibido en la cena de Navidad.", "Name a banned topic at Christmas dinner."], ["Di algo que se dice al estornudar alguien.", "Name something you say when someone sneezes."], ["¿Cuál es el peor sitio para quedarse encerrado?", "What's the worst place to get locked in?"], ["Di una verdura que no le gusta a nadie.", "Name a vegetable nobody likes."], ["Di algo que llevan todos los turistas.", "Name something every tourist carries."], ["¿Qué haces cuando no te acuerdas de un nombre?", "What do you do when you can't remember someone's name?"], ["Di un superhéroe.", "Name a superhero."], ["Di algo que cuesta demasiado dinero.", "Name something that costs too much."], ["¿Qué es lo más pesado de vivir con otra gente?", "What's the most annoying thing about living with other people?"], ["Di una mascota rara.", "Name an unusual pet."], ["Di un ingrediente de la paella.", "Name a paella ingredient."], ["¿Qué estación del año es la mejor?", "Which season is the best?"], ["Di algo que hay en una mesilla de noche.", "Name something on a bedside table."], ["Di una razón para bloquear a alguien.", "Name a reason to block someone."], ["¿Qué es lo primero que salvarías de un incendio?", "What's the first thing you'd save from a fire?"], ["Di algo que hacen los borrachos.", "Name something drunk people do."], ["Di una marca de coches cara.", "Name an expensive car brand."], ["¿Cuántas horas hay que dormir?", "How many hours should you sleep?"], ["Di algo que se come con las manos.", "Name something you eat with your hands."], ["Di un trabajo que no harías ni loco.", "Name a job you'd never do."], ["¿Qué olor te recuerda al verano?", "Which smell reminds you of summer?"], ["Di algo blanco.", "Name something white."], ["Di un sitio donde siempre hay cola.", "Name a place where there's always a queue."], ["¿Qué aplicación borrarías del móvil?", "Which app would you delete from your phone?"], ["Di una fobia.", "Name a phobia."], ["Di algo que se hace mal a propósito.", "Name something people do badly on purpose."], ["¿Qué instrumento es el más molesto en un vecino?", "Which instrument is the most annoying from a neighbour?"], ["Di un postre.", "Name a dessert."], ["Di algo que dirías si vieras un fantasma.", "Name something you'd say if you saw a ghost."], ["¿Quién ganaría una pelea entre animales?", "Which animal would win a fight between animals?"], ["Di algo que siempre lleva un padre a la playa.", "Name something a dad always takes to the beach."], ["Di una palabrota.", "Name a swear word."], ["¿Qué harías si fueras invisible?", "What would you do if you were invisible?"], ["Di algo que da vergüenza comprar.", "Name something embarrassing to buy."], ["Di un planeta que no sea la Tierra.", "Name a planet other than Earth."], ["¿Cuál es la peor forma de ligar?", "What's the worst way to flirt?"], ["Di algo que hay en una cartera.", "Name something in a wallet."], ["Di un disfraz típico.", "Name a typical fancy dress costume."], ["¿Qué te pone de mal humor por la mañana?", "What puts you in a bad mood in the morning?"], ["Di algo que solo hacen los ricos.", "Name something only rich people do."], ["Di una forma de matar a un vampiro.", "Name a way to kill a vampire."], ["¿Qué salsa va con todo?", "Which sauce goes with everything?"], ["Di algo que se hace antes de una cita.", "Name something you do before a date."], ["Di un animal que empiece por la letra G.", "Name an animal that starts with the letter G in your language."], ["¿Cuál es el mejor plan para un domingo?", "What's the best plan for a Sunday?"], ["Di algo que le molesta a tu madre.", "Name something that annoys your mum."], ["Di un actor o una actriz.", "Name an actor."], ["¿Qué harías en el último día del mundo?", "What would you do on the last day on Earth?"], ["Di algo que se tira a la basura demasiado pronto.", "Name something people throw away too soon."], ["Di una herramienta.", "Name a tool."], ["¿Qué no puede faltar en un bocadillo?", "What can't be missing from a sandwich?"], ["Di algo que se moja y no pasa nada.", "Name something that's fine if it gets wet."], ["Di un motivo para llorar de alegría.", "Name a reason to cry with joy."], ["¿Qué es más incómodo de encontrarte en la calle?", "Who's the most awkward person to bump into in the street?"], ["Di algo que brilla.", "Name something shiny."], ["Di una costumbre asquerosa.", "Name a disgusting habit."], ["¿Cuál es la mejor parte de una boda?", "What's the best part of a wedding?"], ["Di algo que dirías para acabar una llamada.", "Name something you'd say to end a phone call."], ["Di una raza de perro.", "Name a dog breed."], ["¿Qué le pedirías a un genio de la lámpara?", "What would you ask a genie for?"], ["Di algo que hace ruido por la noche.", "Name something that makes noise at night."], ["Di una isla.", "Name an island."], ["¿Qué se compra cuando se tiene una crisis de los cuarenta?", "What do people buy during a midlife crisis?"], ["Di algo que está mejor con chocolate.", "Name something that's better with chocolate."]];</script>
 <script>"use strict";
+
 {
 /* ---------- utilidades ---------- */
 const $=s=>document.querySelector(s), app=$("#app"), sheet=$("#sheet");
@@ -2369,7 +2371,9 @@ const ABC="ABCDEFGHJKMNPQRSTUVWXYZ23456789";
 const token=n=>Array.from({length:n},()=>ABC[rnd(ABC.length)]).join("");
 const clone=o=>JSON.parse(JSON.stringify(o));
 const me=ls.get("id")||token(10); ls.set("id",me);
-const MAX=20;
+const RANDO="RANDO", MAX=20;
+const GAME="oveja";
+const GAMES={cartas:["C","Cartas contra la humanidad","Cards against humanity"],oveja:["V","La oveja negra","The black sheep"],diccionario:["D","El diccionario mentiroso","The lying dictionary"]};
 /* ---------- idioma: el elegido a mano; si no, el del móvil ---------- */
 const ui=()=>ls.get("lang")||(/^(es|ca|gl|eu)/i.test(navigator.language||"es")?"es":"en");
 const X=(es,en)=>ui()==="en"?en:es;
@@ -2413,11 +2417,13 @@ function gotState(s){
   const was=S;S=s;keep();
   if(P(me)&&s.ack?.[me])out=out.filter(a=>a.n>s.ack[me]);
   if(was&&P(me,was)&&!P(me)&&s.phase!=="closed"){quit(X("Has salido de la mesa.","You left the table."));return}
-  if(s.phase==="closed"){quit(X("La mesa se ha cerrado.","The table was closed."));return}
+  if(s.phase==="closed"){if(s.go&&GAMES[s.go.g]&&/^[A-Z0-9]{6}$/.test(s.go.code)){jump(s.go,false);return}quit(X("La mesa se ha cerrado.","The table was closed."));return}
     if(was&&was.round!==s.round){pick=null;draft="";buzz()}
   paint();
 }
 const keep=()=>ls.set("mesaO",{code,S:dealer()?S:null,t:Date.now()});
+/* Cambiar de juego: todos los móviles saltan a la mesa nueva y entran solos */
+function jump(go,create){try{sessionStorage.setItem("cch.auto",JSON.stringify({code:go.code,create,name:ls.get("name")||"?"}))}catch{}for(const c of net.cl)c.end(true);net.cl=[];view="";ls.del("mesaO");location.href=go.g+".html#"+go.code}
 const push=()=>send("s",S,true);
 function commit(f){const d=clone(S);if(f(d)===false)return false;d.v++;S=d;keep();push();paint();return true}
 const ping=()=>{if(net.key&&P(me))send("p",{id:me})};
@@ -2457,8 +2463,8 @@ function askQ(d){
   d.q=d.Q.pop();d.used.push(d.q);d.ans={};d.groups=[];d.top=-1;d.fresh=false;d.round++;d.phase="write";
 }
 function toGroup(d){auto(d);d.phase="group"}
-function champions(d){
-  const c=d.players.filter(p=>p.pts>=d.opts.goal&&p.id!==d.black);if(!c.length)return false;
+function champions(d,ya){
+  const c=d.players.filter(p=>p.id!==d.black&&(ya||limOk(d,p.pts)));if(!c.length)return false;
   const m=Math.max(...c.map(p=>p.pts));d.champs=c.filter(p=>p.pts===m).map(p=>p.id);d.phase="end";return true;
 }
 function count(d){
@@ -2466,7 +2472,7 @@ function count(d){
   d.top=m>1&&best.length===1?g.indexOf(best[0]):-1;
   if(d.top>=0)for(const id of g[d.top]){const p=P(id,d);if(p)p.pts++}
   d.fresh=false;if(alone.length===1&&g.length>1){d.black=alone[0][0];d.fresh=true}
-  d.phase="result";champions(d);
+  d.n=(d.n||0)+1;d.phase="result";champions(d);
 }
 function remove(d,id){
   const i=d.players.findIndex(p=>p.id===id);if(i<0)return false;
@@ -2479,6 +2485,30 @@ function remove(d,id){
   }else if(d.phase==="result"&&d.players.length<MIN){d.phase="lobby";d.paused=true}
   return true;
 }
+
+/* ---------- cuándo acaba la partida: por puntos, por rondas o sin límite ---------- */
+const limBy=d=>d.opts.by||(d.opts.goal?"pts":"libre"),limN=d=>limBy(d)==="rondas"?d.opts.rds||sugR(d):d.opts.goal||SUGP;
+/* Rondas recomendadas: con juez, las justas para que todos lo sean las mismas veces (8 o más) */
+const sugR=d=>{const n=d.players.length;return JUEZ(d)&&n>2?n*Math.ceil(8/n):10};
+const limOk=(d,m)=>limBy(d)==="pts"?m>=d.opts.goal:limBy(d)==="rondas"&&(d.n||0)>=limN(d);
+const rondaT=()=>{const f=["result","end"].includes(S.phase),k=Math.max(1,(S.n||0)+(f?0:1));return X("Ronda ","Round ")+k+(limBy(S)==="rondas"&&k<=limN(S)?X(" de "," of ")+limN(S):"")};
+const limT=()=>limBy(S)==="libre"?X("Sin límite: se juega hasta que lo decidáis.","No limit: play until you decide to stop."):limBy(S)==="rondas"?X(`Se juegan ${limN(S)} rondas y gana quien más ${UNI()} tenga.`,`${limN(S)} rounds. Whoever has the most ${UNI()} wins.`):X(`Gana quien llegue a ${limN(S)} ${UNI(limN(S))}.`,`First to ${limN(S)} ${UNI(limN(S))} wins.`);
+function limUI(){
+  const by=limBy(S),v=limN(S),n=S.players.length,sg=by==="rondas"?sugR(S):SUGP,l=X("Límite de la partida","Game length");
+  return`<p class="lab">${l}</p><div class="seg" role="group" aria-label="${l}">${[["pts",cap(UNI())],["rondas",X("Rondas","Rounds")],["libre",X("Sin límite","No limit")]].map(([k,t])=>btn("por",t,by===k?"on":"",`data-v="${k}" aria-pressed="${by===k}"`)).join("")}</div>
+  ${by==="libre"?"":`<div class="paso">${btn("menos","−","",`aria-label="${X("Uno menos","One less")}" ${v<=1?"disabled":""}`)}<input id="gl" type="text" inputmode="numeric" maxlength="3" autocomplete="off" aria-label="${by==="pts"?cap(UNI())+X(" para ganar"," to win"):X("Número de rondas","Number of rounds")}" value="${v}">${btn("mas","+","",`aria-label="${X("Uno más","One more")}" ${v>=100?"disabled":""}`)}</div>`}
+  <p class="hint">${limT()}</p>${by==="libre"?"":`<p class="hint"><b>${X("Recomendado:","Suggested:")} ${sg}.</b> ${by==="rondas"?(JUEZ(S)&&n>2?X(`Sois ${n} y así todos hacéis de juez las mismas veces.`,`With ${n} players, everyone judges equally often.`):X("Una partida de duración media.","A medium-length game.")):X("Una partida corta. Subidlo si queréis jugar más rato.","A short game. Raise it to play for longer.")} ${v!==sg?btn("suge",X("Poner lo recomendado","Use the suggestion"),"text"):""}`}</p>`;
+}
+const cap=t=>t[0].toUpperCase()+t.slice(1);
+/* Lo que no sea un número de 1 a 100 vuelve al valor anterior */
+const meta=v=>{const o=limN(S),n=/^\d+$/.test(String(v).trim())?Math.min(100,Math.max(1,+v)):o;if(n!==o)act("lim",{n});else{const g=$("#gl");if(g)g.value=n}};
+const glv=()=>{const g=$("#gl");return g&&/^\d+$/.test(g.value.trim())?+g.value:limN(S)};
+/* Se espera un poco para no redibujar justo cuando se está pulsando otro botón */
+document.addEventListener("change",e=>{if(e.target.id==="gl")setTimeout(()=>{if(S?.phase==="lobby"&&$("#gl")&&document.activeElement!==$("#gl"))meta($("#gl").value)},350)});
+document.addEventListener("keydown",e=>{if(e.target.id==="gl"&&e.key==="Enter")e.target.blur()});
+const glSave=()=>document.activeElement?.id==="gl"?$("#gl").value:null,glBack=v=>{const g=$("#gl");if(v!==null&&g){g.value=v;g.focus({preventScroll:true})}};
+const UNI=n=>n===1?X("oveja","sheep"):X("ovejas","sheep"),JUEZ=d=>false,SUGP=8;
+const acaba=d=>champions(d,true);
 function rules(id,type,x){
   return commit(d=>{
     const p=P(id,d),boss=d.dealer===id;
@@ -2491,11 +2521,10 @@ function rules(id,type,x){
     switch(type){
       case"leave":return remove(d,id);
       case"kick":return boss&&x.id!==id?remove(d,x.id):false;
-      case"goal":if(!boss||d.phase!=="lobby"||![5,8,12].includes(x.g))return false;d.opts.goal=x.g;return;
       case"addq":{if(d.phase!=="lobby"||d.cq.length>=100)return false;const t=String(x.t||"").trim().slice(0,140);if(!t)return false;d.cq.push(t);if(d.paused)d.Q.splice(rnd(d.Q.length+1),0,"q"+(d.cq.length-1));return}
       case"start":if(!boss||d.players.length<MIN||!["lobby","end"].includes(d.phase))return false;
         if(!d.paused||d.phase==="end"){d.Q=shuf([...PREG.keys(),...d.cq.map((_,i)=>"q"+i)].filter(q=>!d.used.includes(q)));if(d.Q.length<30){d.Q=shuf([...PREG.keys(),...d.cq.map((_,i)=>"q"+i)]);d.used=[]}
-          for(const q of d.players)q.pts=0;d.black=null;d.champs=[]}
+          for(const q of d.players)q.pts=0;d.black=null;d.champs=[];d.n=0;d.opts.rds=d.opts.rds||sugR(d)}
         d.paused=false;if(champions(d))return;askQ(d);return;
       case"ans":{if(d.phase!=="write"||x.r!==d.round)return false;const t=String(x.t||"").trim().replace(/\s+/g," ").slice(0,40);if(!t)return false;d.ans[id]=t;if(!waiting(d).length)toGroup(d);return}
       case"close":if(!boss||d.phase!=="write"||Object.keys(d.ans).length<2)return false;toGroup(d);return;
@@ -2505,7 +2534,11 @@ function rules(id,type,x){
       case"redo":if(!boss||d.phase!=="group")return false;auto(d);return;
       case"count":if(!boss||d.phase!=="group"||!d.groups.length)return false;count(d);return;
       case"next":if(!boss||d.phase!=="result"||x.r!==d.round)return false;askQ(d);return;
+      case"lim":{if(!boss||d.phase!=="lobby")return false;if(["pts","rondas","libre"].includes(x.by)){if(!d.opts.goal)d.opts.goal=7;d.opts.by=x.by}
+        if(Number.isInteger(x.n)&&x.n>=1&&x.n<=100&&limBy(d)!=="libre")d.opts[limBy(d)==="rondas"?"rds":"goal"]=x.n;return}
+      case"fin":if(!boss||d.phase!=="result")return false;acaba(d);return;
       case"lobby":if(!boss||d.phase!=="end")return false;d.phase="lobby";d.paused=false;return;
+      case"go":if(!boss||!GAMES[x.g]||x.g===GAME)return false;d.phase="closed";d.go={g:x.g,code:x.code};return;
       case"shut":if(!boss)return false;d.phase="closed";return;
     }
     return false;
@@ -2524,7 +2557,7 @@ async function enter(c,name,create){
   if(create)commitNew(name);else if(!S)join(name);
   keep();awake();paint();
 }
-function commitNew(name){S={v:1,ep:1,dealer:me,phase:"lobby",round:0,players:[{id:me,name,pts:0}],q:null,Q:[],used:[],ans:{},groups:[],top:-1,black:null,fresh:false,cq:[],ack:{},opts:{goal:8},champs:[],paused:false};keep()}
+function commitNew(name){S={v:1,ep:1,dealer:me,phase:"lobby",round:0,players:[{id:me,name,pts:0}],cq:[],ack:{},paused:false,q:null,Q:[],used:[],ans:{},groups:[],top:-1,black:null,fresh:false,opts:{goal:8},champs:[]};keep()}
 function join(name){const t=setInterval(()=>{if(view!=="game"){clearInterval(t);return}if(!S)return;clearInterval(t);if(!P(me))act("join",{name})},200)}
 function quit(msg){for(const c of net.cl)c.end(true);net.cl=[];S=null;out=[];view="";ls.del("mesaO");sheet.close?.();try{history.replaceState(null,"",location.pathname+location.search)}catch{}home(msg)}
 let wl;async function awake(){try{wl=await navigator.wakeLock?.request("screen")}catch{}}
@@ -2552,7 +2585,7 @@ function home(msg=""){
   <form id="f"><label for="nm">${X("Tu nombre","Your name")}</label><input id="nm" maxlength="16" autocomplete="nickname" value="${esc(n)}" placeholder="${X("Cómo te llaman","What people call you")}">
   ${h||back?btn("go",`${X("Entrar en la mesa","Join table")} ${h||m.code}`,"main",`type="submit" data-c="${h||m.code}"`)+btn("other",X("Otra mesa","Another table"),"text",'type="button"')
   :btn("create",X("Crear mesa","Create a table"),"main",'type="button"')+`<div class="or"><label for="cd">${X("O entra con un código","Or join with a code")}</label><div><input id="cd" maxlength="6" autocapitalize="characters" autocomplete="off" spellcheck="false" placeholder="${X("6 letras","6 letters")}">${btn("code",X("Entrar","Join"),"",'type="submit"')}</div></div>`}</form>
-  <p class="pie">${X("De 3 a","3 to")} ${MAX} ${X("personas, cada una con su móvil y sin registrarse. Mejor a partir de 5.","players, each on their own phone, no sign-up. Best with 5 or more.")}</p></main>`;
+  <p><a href="index.html">${X("Ver los otros juegos","See the other games")}</a></p><p class="pie">${X("De 3 a","3 to")} ${MAX} ${X("personas, cada una con su móvil y sin registrarse. Mejor a partir de 5.","players, each on their own phone, no sign-up. Best with 5 or more.")}</p></main>`;
 }
 let lastKey="";
 function paint(){
@@ -2568,8 +2601,8 @@ function paint(){
   ${gone&&net.up()?`<div class="note" role="status"><p>${esc(nameOf(S.dealer))} ${X("lleva la partida y su móvil no responde.","is running the game and their phone isn’t responding.")}</p>${btn("take",X("Llevarla desde el mío","Run it from mine"))}</div>`:""}`;
   /* Mientras alguien escribe no se redibuja su campo, solo lo de alrededor */
   if(S.phase==="write"&&!sent&&key===lastKey&&$("#an")){$("#head").innerHTML=head;$("#dyn").innerHTML=who();$("#bar").innerHTML=bossBar()}
-  else{const y=key===lastKey?scrollY:0;app.className="game "+S.phase+(key!==lastKey?" fresh":"");
-    app.innerHTML=`<div id="head">${head}</div>${({lobby,write,group,result,end})[S.phase](sent)}`;scrollTo(0,y)}
+  else{const y=key===lastKey?scrollY:0,gl=glSave();app.className="game "+S.phase+(key!==lastKey?" fresh":"");
+    app.innerHTML=`<div id="head">${head}</div>${({lobby,write,group,result,end})[S.phase](sent)}`;glBack(gl);scrollTo(0,y)}
   lastKey=key;if(sheet.open&&sheet.dataset.k==="menu")menu();
 }
 let lightKey="";function paintLight(){const k=S.players.map(p=>+on(p.id)).join("")+net.up()+(!P(me)&&Date.now()-joined0>12000);if(k!==lightKey){lightKey=k;paint()}}
@@ -2579,11 +2612,11 @@ function lobby(){
   const q=qrcode(0,"M");q.addData(link());q.make();const n=S.players.length,b=dealer();
   return`<main class="lob"><section class="card inv"><div class="qr">${q.createSvgTag({scalable:true,margin:0})}</div><div><p>${X("Escanead el código o entrad con","Scan the code or join with")}</p><strong>${esc(code)}</strong>${btn("share",X("Compartir enlace","Share link"),"dark")}</div></section>
   <section><h2>${S.paused?X("Partida en pausa","Game paused"):X("En la mesa","At the table")}</h2>${who()}${S.paused?`<p>${X("Falta gente para seguir. Las ovejas se conservan.","Not enough players to go on. Sheep are kept.")}</p>`:""}</section>
-  <section><h2>${X("Ovejas para ganar","Sheep to win")}</h2>${b?`<div class="seg" role="group">${[5,8,12].map(g=>btn("goal",g,S.opts.goal===g?"on":"",`data-g="${g}" aria-pressed="${S.opts.goal===g}"`)).join("")}</div>`:`<p>${S.opts.goal}</p>`}</section>
+  <section><h2>${X("Reglas de la mesa","Table rules")}</h2>${b?limUI():`<p>${limT()}</p>`}</section>
   <section><h2>${X("Vuestras preguntas","Your own questions")}</h2><p>${S.cq.length?`${X("Añadidas:","Added:")} ${S.cq.length}.`:X("Escribid preguntas sobre vuestro grupo y se mezclan con las demás.","Write questions about your group and they get shuffled in.")}</p>${btn("writeq",X("Escribir una pregunta","Write a question"))}</section></main>
   <div class="bar" id="bar">${b?btn("start",n<MIN?X(`Faltan ${MIN-n} para empezar`,`${MIN-n} more to start`):S.paused?X("Seguir la partida","Resume game"):X("Empezar","Start"),"main",n<MIN?"disabled":""):`<p>${esc(nameOf(S.dealer))} ${X("empieza la partida cuando estéis todos.","starts the game once everyone is here.")}</p>`}</div>`;
 }
-const qcard=()=>`<section class="card q"><small>${X("Ronda","Round")} ${S.round}</small><p>${esc(question())}</p></section>`;
+const qcard=()=>`<section class="card q"><small>${rondaT()}</small><p>${esc(question())}</p></section>`;
 function write(sent){
   const mine=S.ans[me]??out.find(a=>a.type==="ans"&&a.data.r===S.round)?.data.t;
   return`<main>${qcard()}${sent?`<section><h2>${X("Tu respuesta","Your answer")}: ${esc(mine)}</h2><p>${X("Camuflado o no, ya veremos.","Blended in or not, we’ll see.")}</p>${btn("edit",X("Cambiar respuesta","Change answer"))}</section>`
@@ -2598,8 +2631,8 @@ function group(){
   <div class="bar" id="bar">${b?btn("count",X("Contar ovejas","Count sheep"),"main")+(n?btn("redo",X("Deshacer uniones","Undo joins"),"text"):""):`<p>${X("A ver quién se ha camuflado…","Let’s see who blended in…")}</p>`}</div>`;
 }
 function flock(){
-  const g=S.opts.goal,r=[...S.players].sort((a,b)=>b.pts-a.pts);
-  return`<ol class="flock">${r.map(p=>`<li class="${p.id===S.black?"bl":""}"><div><span>${esc(p.name)}${p.id===me?X(" (tú)"," (you)"):""}</span><strong>${p.pts}</strong></div><div class="row" role="img" aria-label="${p.pts} ${X("de","of")} ${g}${p.id===S.black?", "+X("con la oveja negra","with the black sheep"):""}">${Array.from({length:Math.min(Math.max(g,p.pts),16)},(_,i)=>oveja(i<p.pts?"":"no")).join("")}${p.id===S.black?oveja("negra"):""}</div></li>`).join("")}</ol>`;
+  const pt=limBy(S)==="pts",r=[...S.players].sort((a,b)=>b.pts-a.pts),g=pt&&S.opts.goal<=16?S.opts.goal:Math.min(16,r[0].pts);
+  return`<ol class="flock">${r.map(p=>`<li class="${p.id===S.black?"bl":""}"><div><span>${esc(p.name)}${p.id===me?X(" (tú)"," (you)"):""}</span><strong>${p.pts}</strong></div><div class="row" role="img" aria-label="${p.pts}${pt?X(" de "," of ")+S.opts.goal:""}${p.id===S.black?", "+X("con la oveja negra","with the black sheep"):""}">${Array.from({length:Math.min(Math.max(g,p.pts),16)},(_,i)=>oveja(i<p.pts?"":"no")).join("")}${p.id===S.black?oveja("negra"):""}</div></li>`).join("")}</ol>`;
 }
 function verdict(){
   const g=S.top>=0?S.groups[S.top]:null,inn=g?.includes(me),caught=S.fresh&&S.black===me;
@@ -2608,11 +2641,11 @@ function verdict(){
   ${S.fresh?`<p class="lead">${S.black===me?X("Te llevas la oveja negra: no puedes ganar hasta que pille a otro.","You take the black sheep: you can’t win until someone else gets caught."):`<b>${esc(nameOf(S.black))}</b> ${X("se queda solo con","was alone with")} <b>${esc(S.ans[S.black]||"")}</b> ${X("y se lleva la oveja negra.","and takes the black sheep.")}`}</p>`:""}`;
 }
 function result(){
-  return`<main>${verdict()}${flock()}</main><div class="bar" id="bar">${dealer()?btn("next",X("Siguiente pregunta","Next question"),"main"):`<p>${esc(nameOf(S.dealer))} ${X("pasa a la siguiente.","moves on to the next one.")}</p>`}</div>`;
+  return`<main>${verdict()}${flock()}</main><div class="bar" id="bar">${dealer()?btn("next",X("Siguiente pregunta","Next question"),"main")+(dealer()&&limBy(S)==="libre"?btn("fin",X("Terminar la partida","End the game"),"text"):""):`<p>${esc(nameOf(S.dealer))} ${X("pasa a la siguiente.","moves on to the next one.")}</p>`}</div>`;
 }
 function end(){
   const w=S.champs.map(nameOf);
-  return`<main><div class="hero">${oveja()}</div><h1 class="won">${esc(list(w))} ${w.length>1?X("ganan la partida","win the game"):X("gana la partida","wins the game")}</h1>${S.top>=0?`<p class="lead">${X("La última respuesta del rebaño:","The flock’s last answer:")} <b>${esc(word(S.groups[S.top]))}</b>.</p>`:""}${flock()}</main><div class="bar" id="bar">${dealer()?btn("start",X("Otra partida","Another game"),"main",S.players.length<MIN?"disabled":"")+btn("lobby",X("Cambiar reglas o preguntas","Change rules or questions"),"text"):`<p>${esc(nameOf(S.dealer))} ${X("decide si hay otra.","decides if there’s another.")}</p>`}</div>`;
+  return`<main><div class="hero">${oveja()}</div><h1 class="won">${esc(list(w))} ${w.length>1?X("ganan la partida","win the game"):X("gana la partida","wins the game")}</h1>${S.top>=0?`<p class="lead">${X("La última respuesta del rebaño:","The flock’s last answer:")} <b>${esc(word(S.groups[S.top]))}</b>.</p>`:""}${flock()}</main><div class="bar" id="bar">${dealer()?btn("start",X("Otra partida","Another game"),"main",S.players.length<MIN?"disabled":"")+btn("lobby",X("Cambiar reglas o preguntas","Change rules or questions"),"text")+btn("games",X("Jugar a otra cosa","Play something else"),"text"):`<p>${esc(nameOf(S.dealer))} ${X("decide si hay otra.","decides if there’s another.")}</p>`}</div>`;
 }
 /* ---------- paneles ---------- */
 function openSheet(k,h){sheet.dataset.k=k;sheet.innerHTML=h;if(!sheet.open)sheet.showModal()}
@@ -2620,22 +2653,24 @@ function menu(){
   const b=dealer();
   openSheet("menu",`<h2>${X("Mesa","Table")} ${esc(code)}</h2>${flock()}
   ${b&&S.players.length>1?`<details><summary>${X("Sacar a alguien","Remove someone")}</summary>${S.players.filter(p=>p.id!==me).map(p=>btn("kick",esc(p.name),"",`data-id="${esc(p.id)}"`)).join("")}</details>`:""}
-  <details><summary>${X("Cómo se juega","How to play")}</summary><ul><li>${X("Sale una pregunta y todos respondéis en secreto lo que creéis que pondrá la mayoría.","A question comes up and everyone secretly answers what they think most people will write.")}</li><li>${X("Quien está en el grupo más grande se ha camuflado y suma una oveja. Si hay empate, nadie suma.","Whoever is in the biggest group blended in and gets a sheep. On a tie, nobody scores.")}</li><li>${X("Si solo una persona se queda sola, se lleva la oveja negra. Con ella puedes sumar, pero no ganar. La sueltas cuando pillan a otro.","If exactly one person is on their own, they take the black sheep. You can still score with it, but not win. It leaves when someone else gets caught.")}</li><li>${X("Gana quien llegue a","First to")} ${S.opts.goal} ${X("ovejas sin la negra.","sheep without the black one wins.")}</li></ul></details>
+  <details><summary>${X("Cómo se juega","How to play")}</summary><ul><li>${X("Sale una pregunta y todos respondéis en secreto lo que creéis que pondrá la mayoría.","A question comes up and everyone secretly answers what they think most people will write.")}</li><li>${X("Quien está en el grupo más grande se ha camuflado y suma una oveja. Si hay empate, nadie suma.","Whoever is in the biggest group blended in and gets a sheep. On a tie, nobody scores.")}</li><li>${X("Si solo una persona se queda sola, se lleva la oveja negra. Con ella puedes sumar, pero no ganar. La sueltas cuando pillan a otro.","If exactly one person is on their own, they take the black sheep. You can still score with it, but not win. It leaves when someone else gets caught.")}</li><li>${limT()} ${X("Quien tenga la oveja negra no puede ganar.","Whoever holds the black sheep can’t win.")}</li></ul></details>
   <details><summary>${X("Quién lleva la partida","Who runs the game")}</summary><p>${b?X("Tu móvil lleva la mesa. Deja esta pantalla abierta mientras jugáis.","Your phone runs the table. Keep this screen open while you play."):X("La lleva el móvil de ","It runs on the phone of ")+esc(nameOf(S.dealer))+"."} ${X("Si se apaga, a los demás les sale un botón para seguir desde el suyo.","If it goes off, the others get a button to carry on from theirs.")}</p><p>${X("Las respuestas viajan cifradas con el código de la mesa por servidores públicos gratuitos.","Answers travel through free public servers, encrypted with the table code.")}</p></details>
-  ${langs()}<div class="col">${btn("share",X("Invitar a más gente","Invite more people"))}${btn("leave",X("Salir de la mesa","Leave the table"))}${b?btn("shut",X("Cerrar la mesa para todos","Close the table for everyone")):""}${btn("x",X("Volver al juego","Back to the game"),"main")}</div>`);
+  ${langs()}${b?`<details ${sheet.dataset.g?"open":""}><summary>${X("Cambiar de juego","Switch game")}</summary><p>${X("Todos pasan al juego nuevo sin volver a escanear. Los puntos empiezan de cero.","Everyone moves to the new game without scanning again. Points start from zero.")}</p>${Object.entries(GAMES).filter(([g])=>g!==GAME).map(([g,t])=>btn("go2",X(t[1],t[2]),"",`data-g="${g}"`)).join("")}</details>`:""}<div class="col">${btn("share",X("Invitar a más gente","Invite more people"))}${b&&S.phase==="result"?btn("fin",X("Terminar la partida ahora","End the game now")):""}${btn("leave",X("Salir de la mesa","Leave the table"))}${b?btn("shut",X("Cerrar la mesa para todos","Close the table for everyone")):""}${btn("x",X("Volver al juego","Back to the game"),"main")}</div>`);
 }
 const ask=(t,a,yes)=>openSheet("ask",`<h2>${t}</h2><div class="col">${btn(a,yes,"main")}${btn("x",X("Cancelar","Cancel"))}</div>`);
 async function share(){const u=link();try{if(navigator.share){await navigator.share({title:TIT(),text:X("Entra en la mesa ","Join table ")+code,url:u});return}}catch(e){if(e.name==="AbortError")return}
   try{await navigator.clipboard.writeText(u);toast(X("Enlace copiado","Link copied"))}catch{openSheet("link",`<h2>${X("Copia el enlace","Copy the link")}</h2><p class="url">${esc(u)}</p><div class="col">${btn("x",X("Listo","Done"),"main")}</div>`)}}
 const nm=()=>{const v=$("#nm").value.trim();if(!v){$("#nm").focus();toast(X("Escribe tu nombre","Type your name"))}return v};
 const A={
-  create(){const n=nm();if(n)enter(token(6),n,true)},
+  create(){const n=nm();if(n)enter(GAMES[GAME][0]+token(5),n,true)},
   go(e){const n=nm();if(n)enter(e.dataset.c,n)},
   code(){const n=nm();if(!n)return;const c=$("#cd").value.trim().toUpperCase();if(!/^[A-Z0-9]{6}$/.test(c)){toast(X("El código tiene 6 letras o números","The code has 6 letters or numbers"));return}enter(c,n)},
   other(){ls.set("name",$("#nm").value.trim());ls.del("mesaO");try{history.replaceState(null,"",location.pathname+location.search)}catch{}home()},
   lang(e){ls.set("lang",e.dataset.l);if(!view){const v=$("#nm").value;home();$("#nm").value=v}else{paint();if(sheet.open)menu()}},
+  games(){sheet.dataset.g=1;menu();delete sheet.dataset.g},
+  go2(e){const g=e.dataset.g,go={g,code:GAMES[g][0]+token(5)};sheet.close();act("go",go);toast(X("Cambiando de juego…","Switching game…"));sending.then(()=>setTimeout(()=>jump(go,true),700))},
   home(){quit()},menu,share,take:takeOver,
-  goal(e){act("goal",{g:+e.dataset.g})},start(){act("start")},lobby(){act("lobby")},
+  por(e){act("lim",{by:e.dataset.v})},menos(){meta(glv()-1)},mas(){meta(glv()+1)},suge(){act("lim",{n:limBy(S)==="rondas"?sugR(S):SUGP})},fin(){if(sheet.open)sheet.close();act("fin")},start(){const g=$("#gl");if(g)meta(g.value);act("start")},lobby(){act("lobby")},
   send(){const t=$("#an").value.trim();if(!t){$("#an").focus();return}draft=t;act("ans",{t,r:S.round})},
   edit(){draft=S.ans[me]||draft;out=out.filter(a=>a.type!=="ans");editing()},
   close(){act("close")},skip(){act("skip")},
@@ -2658,7 +2693,8 @@ document.addEventListener("click",e=>{if(e.target===sheet){sheet.close();return}
 document.addEventListener("submit",e=>{e.preventDefault();const b=e.target.querySelector('[type=submit]');A[b.dataset.a]?.(b)});
 addEventListener("hashchange",()=>{if(!view)home()});
 window.CCH={get S(){return S},get code(){return code},norm};
-home();
+let au=null;try{au=JSON.parse(sessionStorage.getItem("cch.auto"));sessionStorage.removeItem("cch.auto")}catch{}
+if(au&&location.hash.slice(1)===au.code)enter(au.code,au.name,au.create);else home();
 }
 </script>
 </body></html>
